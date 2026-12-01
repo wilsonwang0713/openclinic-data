@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-11-30T21:33:14Z",
+  "fetched_at": "2026-12-01T16:21:26Z",
   "source": "https://www.blood.org.tw/",
-  "updated": "2026-11-30T07:31:00+08:00",
+  "updated": "2026-12-01T07:31:00+08:00",
   "thresholds": {
     "normal": "庫存量7日以上",
     "low": "庫存量4-7日",
@@ -17,8 +17,8 @@
       "stock": {
         "A": "low",
         "B": "normal",
-        "O": "normal",
-        "AB": "normal"
+        "O": "low",
+        "AB": "low"
       }
     },
     {
@@ -51,10 +51,10 @@
       "coverage": "雲嘉南/高屏/澎東",
       "url": "https://www.ks.blood.org.tw/",
       "stock": {
-        "A": "normal",
+        "A": "low",
         "B": "normal",
         "O": "low",
-        "AB": "normal"
+        "AB": "low"
       }
     }
   ]
