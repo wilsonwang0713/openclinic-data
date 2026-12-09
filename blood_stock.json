@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T11:47:46Z",
+  "fetched_at": "2026-12-09T23:34:13Z",
   "source": "https://www.blood.org.tw/",
-  "updated": "2026-12-09T07:31:00+08:00",
+  "updated": "2026-12-10T07:31:00+08:00",
   "thresholds": {
     "normal": "庫存量7日以上",
     "low": "庫存量4-7日",
@@ -15,8 +15,8 @@
       "coverage": "基隆/雙北/宜蘭/花蓮/金馬",
       "url": "https://www.tp.blood.org.tw/",
       "stock": {
-        "A": "low",
-        "B": "normal",
+        "A": "urgent",
+        "B": "low",
         "O": "low",
         "AB": "low"
       }
@@ -30,7 +30,7 @@
         "A": "low",
         "B": "normal",
         "O": "low",
-        "AB": "normal"
+        "AB": "low"
       }
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tc.blood.org.tw/",
       "stock": {
         "A": "low",
-        "B": "normal",
+        "B": "low",
         "O": "low",
         "AB": "low"
       }
@@ -52,7 +52,7 @@
       "url": "https://www.ks.blood.org.tw/",
       "stock": {
         "A": "low",
-        "B": "normal",
+        "B": "low",
         "O": "low",
         "AB": "low"
       }
