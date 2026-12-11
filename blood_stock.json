@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-10T14:40:37Z",
+  "fetched_at": "2026-12-11T01:44:31Z",
   "source": "https://www.blood.org.tw/",
-  "updated": "2026-12-10T07:31:00+08:00",
+  "updated": "2026-12-11T07:31:00+08:00",
   "thresholds": {
     "normal": "庫存量7日以上",
     "low": "庫存量4-7日",
@@ -39,7 +39,7 @@
       "coverage": "中彰投",
       "url": "https://www.tc.blood.org.tw/",
       "stock": {
-        "A": "low",
+        "A": "urgent",
         "B": "low",
         "O": "low",
         "AB": "low"
