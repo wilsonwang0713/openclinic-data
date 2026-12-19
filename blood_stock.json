@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-18T15:09:36Z",
+  "fetched_at": "2026-12-19T05:31:27Z",
   "source": "https://www.blood.org.tw/",
-  "updated": "2026-12-18T07:31:00+08:00",
+  "updated": "2026-12-19T07:31:00+08:00",
   "thresholds": {
     "normal": "庫存量7日以上",
     "low": "庫存量4-7日",
@@ -17,7 +17,7 @@
       "stock": {
         "A": "urgent",
         "B": "low",
-        "O": "low",
+        "O": "urgent",
         "AB": "low"
       }
     },
@@ -29,7 +29,7 @@
       "stock": {
         "A": "urgent",
         "B": "normal",
-        "O": "low",
+        "O": "urgent",
         "AB": "low"
       }
     },
@@ -40,7 +40,7 @@
       "url": "https://www.tc.blood.org.tw/",
       "stock": {
         "A": "urgent",
-        "B": "normal",
+        "B": "low",
         "O": "urgent",
         "AB": "low"
       }
