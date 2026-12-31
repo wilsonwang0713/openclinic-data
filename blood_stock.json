@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-30T16:20:18Z",
+  "fetched_at": "2026-12-31T06:59:22Z",
   "source": "https://www.blood.org.tw/",
-  "updated": "2026-12-30T07:31:00+08:00",
+  "updated": "2026-12-31T07:31:00+08:00",
   "thresholds": {
     "normal": "庫存量7日以上",
     "low": "庫存量4-7日",
@@ -17,7 +17,7 @@
       "stock": {
         "A": "urgent",
         "B": "low",
-        "O": "low",
+        "O": "urgent",
         "AB": "low"
       }
     },
@@ -27,7 +27,7 @@
       "coverage": "桃竹苗",
       "url": "https://www.sc.blood.org.tw/",
       "stock": {
-        "A": "low",
+        "A": "urgent",
         "B": "normal",
         "O": "low",
         "AB": "low"
@@ -42,7 +42,7 @@
         "A": "low",
         "B": "normal",
         "O": "low",
-        "AB": "normal"
+        "AB": "low"
       }
     },
     {
